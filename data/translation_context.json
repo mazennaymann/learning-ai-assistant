@@ -1,0 +1,26 @@
+[
+  {
+    "src_lang": "en",
+    "tgt_lang": "ar",
+    "source": "The deadline for the machine learning project is tomorrow.",
+    "target": "الموعد النهائي لمشروع التعلم الآلي هو غداً."
+  },
+  {
+    "src_lang": "en",
+    "tgt_lang": "arz",
+    "source": "I want to go home now.",
+    "target": "عايز اروح للبيت الان."
+  },
+  {
+    "src_lang": "en",
+    "tgt_lang": "ar",
+    "source": "The deadline for the machine learning project is tomorrow.",
+    "target": "الموعد النهائي لمشروع تعلم الآلة غداً"
+  },
+  {
+    "src_lang": "en",
+    "tgt_lang": "arz",
+    "source": "How are you today?",
+    "target": "كيف حالك اليوم؟"
+  }
+]
