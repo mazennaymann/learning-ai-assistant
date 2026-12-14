@@ -1,0 +1,60 @@
+{"id":"en_ar_01","direction":"en-ar","dialect":"msa","source":"Hello, how are you?","reference":"مرحبًا، كيف حالك؟"}
+{"id":"en_ar_02","direction":"en-ar","dialect":"msa","source":"Thank you for waiting.","reference":"شكرًا لانتظارك."}
+{"id":"en_ar_03","direction":"en-ar","dialect":"msa","source":"I have a meeting at nine tomorrow morning.","reference":"لدي اجتماع في التاسعة صباحًا غدًا."}
+{"id":"en_ar_04","direction":"en-ar","dialect":"msa","source":"Please close the window before you leave.","reference":"من فضلك أغلق النافذة قبل أن تغادر."}
+{"id":"en_ar_05","direction":"en-ar","dialect":"msa","source":"The train is ten minutes late.","reference":"القطار متأخر عشر دقائق."}
+{"id":"en_ar_06","direction":"en-ar","dialect":"msa","source":"We need fresh bread, milk, and two apples.","reference":"نحتاج إلى خبز طازج وحليب وتفاحتين."}
+{"id":"en_ar_07","direction":"en-ar","dialect":"msa","source":"Could you explain that more slowly?","reference":"هل يمكنك شرح ذلك ببطء أكبر؟"}
+{"id":"en_ar_08","direction":"en-ar","dialect":"egyptian","source":"Where can I get a cup of tea around here?","reference":"أجيب منين كوباية شاي من هنا؟"}
+{"id":"en_ar_09","direction":"en-ar","dialect":"msa","source":"The museum is across the street, next to the bank.","reference":"يقع المتحف على الجانب الآخر من الشارع بجوار البنك."}
+{"id":"en_ar_10","direction":"en-ar","dialect":"msa","source":"I forgot my keys at home.","reference":"نسيت مفاتيحي في المنزل."}
+{"id":"en_ar_11","direction":"en-ar","dialect":"msa","source":"The weather should be cooler this weekend.","reference":"من المفترض أن يكون الطقس أبرد في عطلة نهاية الأسبوع."}
+{"id":"en_ar_12","direction":"en-ar","dialect":"msa","source":"Take this medicine with food, unless your doctor says otherwise.","reference":"تناول هذا الدواء مع الطعام، ما لم ينصحك طبيبك بخلاف ذلك."}
+{"id":"en_ar_13","direction":"en-ar","dialect":"mixed","source":"Please send the invoice by email before 5 PM.","reference":"من فضلك أرسل الفاتورة عبر البريد الإلكتروني قبل الساعة الخامسة مساءً."}
+{"id":"en_ar_14","direction":"en-ar","dialect":"msa","source":"Although the road was crowded, we arrived before the concert began.","reference":"على الرغم من ازدحام الطريق، وصلنا قبل بدء الحفل."}
+{"id":"en_ar_15","direction":"en-ar","dialect":"mixed","source":"In this app, tap “Settings” and then choose “Privacy.”","reference":"في هذا التطبيق، اضغط على “Settings” ثم اختر “Privacy”."}
+{"id":"en_ar_16","direction":"en-ar","dialect":"msa","source":"She has worked at the library since she graduated from university.","reference":"تعمل في المكتبة منذ تخرجها من الجامعة."}
+{"id":"en_ar_17","direction":"en-ar","dialect":"egyptian","source":"What are you doing this evening?","reference":"هتعمل إيه النهارده بالليل؟"}
+{"id":"en_ar_18","direction":"en-ar","dialect":"msa","source":"The instructions are available in English and Arabic.","reference":"التعليمات متاحة باللغتين الإنجليزية والعربية."}
+{"id":"en_ar_19","direction":"en-ar","dialect":"msa","source":"If the screen freezes, save your work before restarting the computer.","reference":"إذا توقفت الشاشة عن الاستجابة، فاحفظ عملك قبل إعادة تشغيل الحاسوب."}
+{"id":"en_ar_20","direction":"en-ar","dialect":"egyptian","source":"I do not know which bus goes to the station.","reference":"أنا مش عارف أنهي أتوبيس بيروح المحطة."}
+{"id":"en_ar_21","direction":"en-ar","dialect":"msa","source":"The report compares the costs of three different options.","reference":"يقارن التقرير تكاليف ثلاثة خيارات مختلفة."}
+{"id":"en_ar_22","direction":"en-ar","dialect":"msa","source":"Please let me know if you need any further information.","reference":"من فضلك أخبرني إذا كنت بحاجة إلى أي معلومات إضافية."}
+{"id":"en_ar_23","direction":"en-ar","dialect":"egyptian","source":"Could you wait for me for five minutes?","reference":"ممكن تستناني خمس دقايق؟"}
+{"id":"en_ar_24","direction":"en-ar","dialect":"msa","source":"The small garden behind the house gets sunlight in the afternoon.","reference":"تصل أشعة الشمس بعد الظهر إلى الحديقة الصغيرة خلف المنزل."}
+{"id":"en_ar_25","direction":"en-ar","dialect":"msa","source":"We changed our plans because the flight was cancelled.","reference":"غيّرنا خططنا لأن الرحلة أُلغيت."}
+{"id":"en_ar_26","direction":"en-ar","dialect":"egyptian","source":"I am looking for a quiet place to study.","reference":"بدور على مكان هادي أذاكر فيه."}
+{"id":"en_ar_27","direction":"en-ar","dialect":"msa","source":"Keep a copy of the receipt in case you need to return the item.","reference":"احتفظ بنسخة من الإيصال تحسبًا لحاجتك إلى إعادة السلعة."}
+{"id":"en_ar_28","direction":"en-ar","dialect":"egyptian","source":"That sounds good; let us meet after work.","reference":"تمام، نتقابل بعد الشغل."}
+{"id":"en_ar_29","direction":"en-ar","dialect":"msa","source":"The researcher repeated the experiment to confirm the result.","reference":"كرر الباحث التجربة للتأكد من النتيجة."}
+{"id":"en_ar_30","direction":"en-ar","dialect":"egyptian","source":"I am tired today, so I will stay home.","reference":"أنا تعبان النهارده، فهقعد في البيت."}
+{"id":"ar_en_01","direction":"ar-en","dialect":"msa","source":"صباح الخير، أتمنى لك يومًا سعيدًا.","reference":"Good morning. I hope you have a pleasant day."}
+{"id":"ar_en_02","direction":"ar-en","dialect":"msa","source":"يرجى قراءة التعليمات قبل تشغيل الجهاز.","reference":"Please read the instructions before operating the device."}
+{"id":"ar_en_03","direction":"ar-en","dialect":"msa","source":"وصلت الحافلة إلى المطار في الموعد المحدد.","reference":"The bus arrived at the airport on time."}
+{"id":"ar_en_04","direction":"ar-en","dialect":"msa","source":"هل يمكنك إرسال العنوان مرة أخرى؟","reference":"Could you send the address again?"}
+{"id":"ar_en_05","direction":"ar-en","dialect":"msa","source":"أحتاج إلى بعض الوقت للتفكير في هذا القرار.","reference":"I need some time to think about this decision."}
+{"id":"ar_en_06","direction":"ar-en","dialect":"msa","source":"تغلق المكتبة أبوابها عند السادسة مساءً.","reference":"The library closes at six in the evening."}
+{"id":"ar_en_07","direction":"ar-en","dialect":"msa","source":"كان الطريق هادئًا في الصباح الباكر.","reference":"The road was quiet early in the morning."}
+{"id":"ar_en_08","direction":"ar-en","dialect":"egyptian","source":"إزيك؟ عامل إيه النهارده؟","reference":"How are you? How are you doing today?"}
+{"id":"ar_en_09","direction":"ar-en","dialect":"msa","source":"تأكد من حفظ الملف في المجلد الصحيح.","reference":"Make sure to save the file in the correct folder."}
+{"id":"ar_en_10","direction":"ar-en","dialect":"msa","source":"لا أستطيع حضور الاجتماع بسبب موعد طبي.","reference":"I cannot attend the meeting because I have a medical appointment."}
+{"id":"ar_en_11","direction":"ar-en","dialect":"msa","source":"يقدم المطعم وجبات نباتية طوال اليوم.","reference":"The restaurant serves vegetarian meals throughout the day."}
+{"id":"ar_en_12","direction":"ar-en","dialect":"msa","source":"إذا هطل المطر، فسنؤجل المباراة إلى الأسبوع المقبل.","reference":"If it rains, we will postpone the match until next week."}
+{"id":"ar_en_13","direction":"ar-en","dialect":"mixed","source":"افتح Settings ثم اختر اللغة من القائمة.","reference":"Open Settings, then choose the language from the menu."}
+{"id":"ar_en_14","direction":"ar-en","dialect":"msa","source":"تساعد القراءة المنتظمة على توسيع المفردات وتحسين الكتابة.","reference":"Regular reading helps expand vocabulary and improve writing."}
+{"id":"ar_en_15","direction":"ar-en","dialect":"msa","source":"لم تكن النتيجة واضحة حتى فحص الفريق جميع البيانات.","reference":"The result was not clear until the team examined all the data."}
+{"id":"ar_en_16","direction":"ar-en","dialect":"egyptian","source":"أنا مش عارف أبدأ منين.","reference":"I do not know where to start."}
+{"id":"ar_en_17","direction":"ar-en","dialect":"msa","source":"وضعت المفاتيح فوق الطاولة بجانب النافذة.","reference":"I put the keys on the table beside the window."}
+{"id":"ar_en_18","direction":"ar-en","dialect":"msa","source":"من الأفضل أن نراجع الأرقام قبل إرسال التقرير النهائي.","reference":"We should review the figures before sending the final report."}
+{"id":"ar_en_19","direction":"ar-en","dialect":"egyptian","source":"معلش، ممكن تعيد السؤال تاني؟","reference":"Sorry, could you repeat the question?"}
+{"id":"ar_en_20","direction":"ar-en","dialect":"msa","source":"تعمل هذه البطارية لمدة تصل إلى عشر ساعات عند الاستخدام المعتدل.","reference":"This battery lasts up to ten hours with moderate use."}
+{"id":"ar_en_21","direction":"ar-en","dialect":"msa","source":"يعيش أخي في مدينة ساحلية صغيرة في شمال البلاد.","reference":"My brother lives in a small coastal city in the north of the country."}
+{"id":"ar_en_22","direction":"ar-en","dialect":"msa","source":"أرسل لي رسالة عندما تصل إلى محطة القطار.","reference":"Send me a message when you arrive at the train station."}
+{"id":"ar_en_23","direction":"ar-en","dialect":"egyptian","source":"الجو حر أوي النهارده، خلينا نقعد جوه.","reference":"It is very hot today; let us stay inside."}
+{"id":"ar_en_24","direction":"ar-en","dialect":"msa","source":"يجب تخزين المواد الغذائية في مكان بارد وجاف.","reference":"Food should be stored in a cool, dry place."}
+{"id":"ar_en_25","direction":"ar-en","dialect":"msa","source":"لم يكتمل المشروع في موعده، لكن معظم العمل أصبح جاهزًا.","reference":"The project was not completed on time, but most of the work is ready."}
+{"id":"ar_en_26","direction":"ar-en","dialect":"egyptian","source":"هجيب لك القهوة وأنا راجع.","reference":"I will get you some coffee on my way back."}
+{"id":"ar_en_27","direction":"ar-en","dialect":"msa","source":"تختلف أسعار التذاكر حسب اليوم ووقت الحجز.","reference":"Ticket prices vary depending on the day and the time of booking."}
+{"id":"ar_en_28","direction":"ar-en","dialect":"egyptian","source":"ما تقلقش، أنا هكلمك أول ما أوصل.","reference":"Do not worry; I will call you as soon as I arrive."}
+{"id":"ar_en_29","direction":"ar-en","dialect":"msa","source":"تشرح الخريطة أفضل طريق للوصول إلى مركز المدينة.","reference":"The map shows the best route to the city center."}
+{"id":"ar_en_30","direction":"ar-en","dialect":"egyptian","source":"إحنا اتفقنا نتقابل الساعة سبعة قدام المحطة.","reference":"We agreed to meet at seven in front of the station."}
