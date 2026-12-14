@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "status": "partial_pending_voice_fixtures",
+  "frozen_at": "2026-12-14",
+  "files": [
+    {
+      "path": "translation.jsonl",
+      "records": 61,
+      "sha256": "5c2bb36be8c0ff4812c29b444ac5d5b155414c2ce4ff72348167280fcb4a414f"
+    },
+    {
+      "path": "text.jsonl",
+      "records": 20,
+      "sha256": "c9dc99e2bbb89f8d096c45361ec98f5ac88f9bf158a1b7bb59a3bf43236f5d27"
+    }
+  ],
+  "pending": {
+    "voice_clips_required": 10,
+    "voice_clips_available": 0,
+    "interruption_cases_required": 5,
+    "interruption_cases_available": 0,
+    "baseline_scoring": "not started"
+  }
+}
