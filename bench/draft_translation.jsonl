@@ -28,6 +28,7 @@
 {"id":"en_ar_28","direction":"en-ar","dialect":"egyptian","source":"That sounds good; let us meet after work.","reference":"تمام، نتقابل بعد الشغل."}
 {"id":"en_ar_29","direction":"en-ar","dialect":"msa","source":"The researcher repeated the experiment to confirm the result.","reference":"كرر الباحث التجربة للتأكد من النتيجة."}
 {"id":"en_ar_30","direction":"en-ar","dialect":"egyptian","source":"I am tired today, so I will stay home.","reference":"أنا تعبان النهارده، فهقعد في البيت."}
+{"id":"en_ar_31","direction":"en-ar","dialect":"egyptian","source":"Do not worry; we will figure it out together.","reference":"ما تقلقش، هنحلها مع بعض."}
 {"id":"ar_en_01","direction":"ar-en","dialect":"msa","source":"صباح الخير، أتمنى لك يومًا سعيدًا.","reference":"Good morning. I hope you have a pleasant day."}
 {"id":"ar_en_02","direction":"ar-en","dialect":"msa","source":"يرجى قراءة التعليمات قبل تشغيل الجهاز.","reference":"Please read the instructions before operating the device."}
 {"id":"ar_en_03","direction":"ar-en","dialect":"msa","source":"وصلت الحافلة إلى المطار في الموعد المحدد.","reference":"The bus arrived at the airport on time."}
