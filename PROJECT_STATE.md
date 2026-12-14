@@ -2,9 +2,10 @@
 
 ## Current stage
 
-Step 0 complete. Step 1 is blocked pending review/freezing of the text drafts,
-labeled voice fixtures, and TTS/interruption test capability. Step 2 audit is
-read-only and complete; no cleanup or optimization has been performed.
+Step 0 complete. Approved translation and text fixtures are frozen. Step 1
+baseline remains incomplete pending labeled voice fixtures, TTS/interruption
+test capability, and scoring. Step 2 audit is read-only and complete; no
+cleanup or optimization has been performed.
 
 ## Environment profile
 
@@ -34,12 +35,15 @@ read-only and complete; no cleanup or optimization has been performed.
 
 ## Baseline and benchmark history
 
-- No `/bench/data` or `/bench/baseline.json` existed at inspection time.
-- Review-only drafts now exist at `bench/draft_translation.jsonl` and
-  `bench/draft_text.jsonl`: 61 valid translation cases (31 EN→AR, 30 AR→EN,
-  15 Egyptian Arabic, 3 mixed-language) and 20 prompts with reference answers.
-  Structure and counts validated locally. These are drafts, not frozen or
-  scored benchmark inputs.
+- No `/bench/baseline.json` existed at inspection time; it remains uncreated
+  because required voice inputs and the TTS test path are missing.
+- User-approved frozen text fixtures are in `bench/data/translation.jsonl`
+  (61 cases: 31 EN→AR, 30 AR→EN, 15 Egyptian Arabic, 3 mixed-language) and
+  `bench/data/text.jsonl` (20 prompts with references). `bench/data/manifest.json`
+  records SHA-256 checksums. JSON structure, counts, checksums, both translation
+  directions, and Egyptian case count were validated locally.
+- No quality or latency scores have been collected; the frozen inputs have not
+  been evaluated.
 - Available voice data: six mono, 16 kHz WAV recordings (one 4.00 s mic test and
   five 1.76–2.62 s utterances); reference transcripts and noise/language labels
   were not present.
@@ -75,6 +79,8 @@ approval and a checkpoint.
 - Tag: `pre-step-0-environment-profile`
 - Fixture-draft checkpoint: `325a36e`
 - Tag before the next state update: `pre-step-1-state-update`
+- Frozen text fixture checkpoint: `638d8d1`
+- Tag before the next state update: `pre-step-1-final-state-update`
 - Local data, recordings, model weights, Python caches, and `.venv` were excluded.
 
 ## Open issues
@@ -88,9 +94,9 @@ approval and a checkpoint.
 
 ## Next 3 actions
 
-1. Review the translation and text drafts; revise as needed, then explicitly
-   approve before freezing or scoring.
-2. Provide labeled voice fixtures and decide how TTS interruption tests will
-   be run.
-3. After all fixtures are approved and complete, establish and save the full
-   baseline before considering any optimization.
+1. Provide ten labeled English/Arabic voice clips and select how the five
+   interruption cases will be tested.
+2. Provide or approve an existing local TTS implementation for the requested
+   audio-latency and interruption measurements.
+3. Define the chat/grammar prompt scoring rubric, then measure and save the
+   complete baseline before considering any optimization.
