@@ -2,9 +2,9 @@
 
 ## Current stage
 
-Step 0 complete. Step 1 is blocked pending a reviewed, fixed benchmark corpus and
-the missing TTS/interruption test capability. Step 2 audit is read-only and
-complete; no cleanup or optimization has been performed.
+Step 0 complete. Step 1 is blocked pending review/freezing of the text drafts,
+labeled voice fixtures, and TTS/interruption test capability. Step 2 audit is
+read-only and complete; no cleanup or optimization has been performed.
 
 ## Environment profile
 
@@ -35,6 +35,11 @@ complete; no cleanup or optimization has been performed.
 ## Baseline and benchmark history
 
 - No `/bench/data` or `/bench/baseline.json` existed at inspection time.
+- Review-only drafts now exist at `bench/draft_translation.jsonl` and
+  `bench/draft_text.jsonl`: 61 valid translation cases (31 EN→AR, 30 AR→EN,
+  15 Egyptian Arabic, 3 mixed-language) and 20 prompts with reference answers.
+  Structure and counts validated locally. These are drafts, not frozen or
+  scored benchmark inputs.
 - Available voice data: six mono, 16 kHz WAV recordings (one 4.00 s mic test and
   five 1.76–2.62 s utterances); reference transcripts and noise/language labels
   were not present.
@@ -68,6 +73,8 @@ approval and a checkpoint.
 - Git initialized after explicit authorization.
 - Source/config/tests-only initial checkpoint: `2ffd68d`
 - Tag: `pre-step-0-environment-profile`
+- Fixture-draft checkpoint: `325a36e`
+- Tag before the next state update: `pre-step-1-state-update`
 - Local data, recordings, model weights, Python caches, and `.venv` were excluded.
 
 ## Open issues
@@ -81,9 +88,9 @@ approval and a checkpoint.
 
 ## Next 3 actions
 
-1. Draft local translation/chat benchmark references for user review; do not
-   score or freeze them until approved.
-2. Obtain labeled voice fixtures and determine how TTS interruption tests will
+1. Review the translation and text drafts; revise as needed, then explicitly
+   approve before freezing or scoring.
+2. Provide labeled voice fixtures and decide how TTS interruption tests will
    be run.
-3. After the fixed corpus is approved, establish and save the complete baseline
-   before considering any optimization.
+3. After all fixtures are approved and complete, establish and save the full
+   baseline before considering any optimization.
